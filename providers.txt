@@ -1,0 +1,5 @@
+ProNet;Standard;300;Ні;0;9-17 год
+GigaLink;Premium;500;Так;150;цілодобова
+Speedy;Basic;250;Так;50;9-17 год
+SkyNet;Business;700;Так;200;цілодобова
+DataWave;Standard Plus;350;Ні;0;цілодобова
